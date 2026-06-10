@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fragment_idioma_language"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:background="@drawable/rljonesbackgroundmobile"
+    tools:context=".IdiomaLanguage">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/txtPrimerNombre"
+            android:layout_width="670dp"
+            android:layout_height="31dp"
+            android:layout_marginTop="40dp"
+            android:text="Choose a Lenguage to check in. / Elige un idioma para registrarse."
+            android:textColor="#000000"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/imgspanish"
+            app:layout_constraintHorizontal_bias="0.396"
+            app:layout_constraintStart_toStartOf="@+id/imgenglish"
+            app:layout_constraintTop_toBottomOf="@+id/imageView" />
+
+        <TextView
+            android:id="@+id/txtPrimerNombre2"
+            android:layout_width="391dp"
+            android:layout_height="60dp"
+            android:text="Welcome Drivers"
+            android:textColor="#000000"
+            android:textSize="50sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.033" />
+
+        <ImageView
+            android:id="@+id/imgenglish"
+            android:layout_width="450dp"
+            android:layout_height="250dp"
+            android:src="@drawable/englishlanguageflag"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.196"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.78" />
+
+        <ImageView
+            android:id="@+id/imgspanish"
+            android:layout_width="450dp"
+            android:layout_height="250dp"
+            android:layout_marginEnd="40dp"
+            android:src="@drawable/spanishlanguageflag"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.723"
+            app:layout_constraintStart_toEndOf="@+id/imgenglish"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.781" />
+
+        <Button
+            android:id="@+id/btnSelectOffice"
+            android:layout_width="137dp"
+            android:layout_height="46dp"
+            android:layout_marginTop="12dp"
+            android:text="Office"
+            android:textSize="22sp"
+            app:layout_constraintStart_toStartOf="@+id/imgenglish"
+            app:layout_constraintTop_toBottomOf="@+id/imgenglish" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="552dp"
+            android:layout_height="189dp"
+            android:layout_marginTop="24dp"
+            android:src="@drawable/rljoneslogo"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtPrimerNombre2" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

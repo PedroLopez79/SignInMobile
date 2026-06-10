@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/fragment_driver_data_description2_english"
+    android:background="@drawable/rljonesbackgroundmobile"
+    tools:context=".DriverDataDescription2English">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="@string/hello_blank_fragment" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <ImageView
+            android:id="@+id/imageView12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="72dp"
+            android:layout_marginEnd="160dp"
+            android:src="@drawable/list"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/textView2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtSignInNotiEN2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="224dp"
+            android:text="What service will you perform ?."
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            android:textStyle="bold|italic"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/rdGroupE"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Spinner
+            android:id="@+id/ddlUOME"
+            android:layout_width="394dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="4dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:entries="@array/ddluomEn"
+            android:nextFocusDown="@+id/edtLoadingNumE"
+            android:spinnerMode="dropdown"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.082"
+            app:layout_constraintStart_toEndOf="@+id/edtPCSE"
+            app:layout_constraintTop_toBottomOf="@+id/txtUOME"></Spinner>
+
+        <Switch
+            android:id="@+id/Keyboard3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="204dp"
+            android:layout_marginTop="5dp"
+            android:backgroundTint="@color/blue"
+            android:checked="true"
+            android:text="Keyboard"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            app:layout_constraintStart_toEndOf="@+id/txtLoadingNumE"
+            app:layout_constraintTop_toBottomOf="@+id/ddlUOME" />
+
+        <!--android:digits="0123456789"-->
+
+        <EditText
+            android:id="@+id/edtPCSE"
+            android:layout_width="204dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/ddlUOME"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.021"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtPCSE" />
+
+        <EditText
+            android:id="@+id/edtLoadingNumE"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/btncontinuardriverdatadescription2english"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.051"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtLoadingNumE" />
+
+        <RadioGroup
+            android:id="@+id/rdGroupE"
+            android:layout_width="740dp"
+            android:layout_height="42dp"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.07"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtSignInNotiEN2">
+
+            <RadioButton
+                android:id="@+id/rdDeliveryE"
+                android:layout_width="200dp"
+                android:layout_height="35dp"
+                android:text="DELIVERY"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/rdPickUpE"
+                android:layout_width="270dp"
+                android:layout_height="35dp"
+                android:text="PICKUP"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/rdTransLoadE"
+                android:layout_width="250dp"
+                android:layout_height="35dp"
+                android:text="TRANSLOAD"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/txtPCSE"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:text="QTY"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edtPCSE"
+            app:layout_constraintTop_toBottomOf="@+id/rdGroupE" />
+
+        <TextView
+            android:id="@+id/txtUOME"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:text="UNIT OF MEASURE"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/ddlUOME"
+            app:layout_constraintTop_toBottomOf="@+id/rdGroupE" />
+
+        <TextView
+            android:id="@+id/txtLoadingNumE"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:text="Reference Number (Pick Up)"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edtLoadingNumE"
+            app:layout_constraintTop_toBottomOf="@+id/ddlUOME" />
+
+        <Button
+            android:id="@+id/btnregresardriverdatadescription2english"
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="52dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="@color/blue"
+            android:text="Back"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btncontinuardriverdatadescription2english" />
+
+        <Button
+            android:id="@+id/btncontinuardriverdatadescription2english"
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="@color/blue"
+            android:text="Next"
+            android:textSize="24sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.383" />
+
+        <ImageView
+            android:id="@+id/btnimagedriverdatadescription2HOMEEnglish"
+            android:layout_width="110dp"
+            android:layout_height="107dp"
+            android:layout_marginTop="88dp"
+            android:layout_marginEnd="28dp"
+            android:src="@drawable/home"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.946"
+            app:layout_constraintStart_toEndOf="@+id/edtLoadingNumE"
+            app:layout_constraintTop_toBottomOf="@+id/btnregresardriverdatadescription2english" />
+
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HOME"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/btnimagedriverdatadescription2HOMEEnglish"
+            app:layout_constraintStart_toStartOf="@+id/btnimagedriverdatadescription2HOMEEnglish"
+            app:layout_constraintTop_toBottomOf="@+id/btnimagedriverdatadescription2HOMEEnglish" />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="521dp"
+            android:layout_height="185dp"
+            android:layout_marginStart="68dp"
+            android:layout_marginTop="16dp"
+            android:src="@drawable/rljoneslogo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="207dp"
+            android:layout_height="46dp"
+            android:layout_marginTop="152dp"
+            android:text="Activity Details"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            android:textStyle="bold|italic"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.049"
+            app:layout_constraintStart_toEndOf="@+id/imageView2"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

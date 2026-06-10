@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ddlequipmentEn">
+        <item>Trailer</item>
+        <item>Van</item>
+        <item>BobTail</item>
+        <item>Flat-Bed</item>
+        <item>Container</item>
+    </string-array>
+    <string-array name="ddlequipmentEs">
+        <item>Trailer</item>
+        <item>Furgoneta</item>
+        <item>Camion (caja)</item>
+        <item>Camion (plataforma)</item>
+        <item>Contenedor</item>
+    </string-array>
+    <string-array name="ddluomEn">
+        <item>Crates</item>
+        <item>Pallets</item>
+        <item>Boxes</item>
+    </string-array>
+    <string-array name="ddluomEs">
+        <item>Crates</item>
+        <item>Paletas</item>
+        <item>Cajas</item>
+    </string-array>
+    <string-array name="ddlbranches">
+        <item>SAN DIEGO WHSE</item>
+        <item>EL PASO WHSE</item>
+        <item>EL PASO WHSE 2</item>
+        <item>PHARR TX WHSE</item>
+        <item>NOGALES AZ, WHSE</item>
+        <item>SAN LUIS WHSE</item>
+        <item>SAN LUIS, INTL COLD STORAGE</item>
+        <item>TECATE WHSE</item>
+        <item>SANTA TERESA WHSE</item>
+        <item>LOGEN TIJUANA WHSE</item>
+        <item>EL PASO WHSE 4</item>
+        <item>CALEXICO WHSE</item>
+        <item>MCALLEN WHSE</item>
+        <item>EL PASO WHSE 5</item>
+        <item>EL PASO WHSE 3</item>
+    </string-array>
+</resources>

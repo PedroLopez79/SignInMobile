@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:id="@+id/fragment_driverdataenglish"
+    android:background="@drawable/rljonesbackgroundmobile"
+    tools:context=".DriverDataEnglish">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/txtBranchesText"
+            android:layout_width="362dp"
+            android:layout_height="43dp"
+            android:layout_marginTop="144dp"
+            android:text="DRIVER INFORMATION"
+            android:textColor="#000000"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.026"
+            app:layout_constraintStart_toEndOf="@+id/imageView2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtPrimerNombreE"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="204dp"
+            android:text="FIRST NAME"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edtPrimerNombreE"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/edtPrimerNombreE"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/edtApellidosE"
+            android:padding="12dp"
+            android:textAlignment="textStart"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.07"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtPrimerNombreE" />
+
+        <EditText
+            android:id="@+id/edtApellidosE"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/edtTelefonoE"
+            android:padding="12dp"
+            android:textAlignment="textStart"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.069"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtApellidosE" />
+
+        <EditText
+            android:id="@+id/edtTelefonoE"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/btncontinuardriverdataenglish"
+            android:padding="12dp"
+            android:textAlignment="textStart"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.069"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtTelefonoE" />
+
+        <TextView
+            android:id="@+id/txtApellidosE"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:text="LAST NAME"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+
+            app:layout_constraintStart_toStartOf="@+id/edtApellidosE"
+            app:layout_constraintTop_toBottomOf="@+id/edtPrimerNombreE" />
+
+        <TextView
+            android:layout_marginTop="80dp"
+            android:id="@+id/txtTelefonoE"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TELEPHONE"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edtTelefonoE"
+            app:layout_constraintTop_toBottomOf="@+id/edtApellidosE" />
+
+        <Button
+            android:id="@+id/btnregresardriverdataenglish"
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="92dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="@color/blue"
+            android:text="Back"
+            android:textSize="22sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btncontinuardriverdataenglish" />
+
+        <Button
+            android:id="@+id/btncontinuardriverdataenglish"
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="@color/blue"
+            android:text="Continue"
+            android:textSize="22sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.355" />
+
+        <Switch
+            android:id="@+id/Keyboard1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/blue"
+            android:checked="true"
+            android:text="Keyboard"
+            android:textColor="#000000"
+            android:textSize="22sp"
+            app:layout_constraintEnd_toEndOf="@+id/edtTelefonoE"
+            app:layout_constraintTop_toBottomOf="@+id/edtTelefonoE" />
+
+        <ImageView
+            android:id="@+id/btnimagedriverdataEnglishHOME"
+            android:layout_width="110dp"
+            android:layout_height="107dp"
+            android:layout_marginTop="52dp"
+            android:layout_marginEnd="40dp"
+            android:src="@drawable/home"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnregresardriverdataenglish" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HOME"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/btnimagedriverdataEnglishHOME"
+            app:layout_constraintStart_toStartOf="@+id/btnimagedriverdataEnglishHOME"
+            app:layout_constraintTop_toBottomOf="@+id/btnimagedriverdataEnglishHOME" />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="521dp"
+            android:layout_height="185dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="4dp"
+            android:src="@drawable/rljoneslogo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/imageView7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="60dp"
+            android:src="@drawable/information"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/txtBranchesText"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

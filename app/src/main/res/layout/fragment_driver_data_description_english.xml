@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/fragment_driver_data_description_english"
+    android:background="@drawable/rljonesbackgroundmobile"
+    tools:context=".DriverDataDescriptionEnglish">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="@string/hello_blank_fragment" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/imageView10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="88dp"
+            android:layout_marginEnd="40dp"
+            android:src="@drawable/transportation"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/textView4"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="305dp"
+            android:layout_height="32dp"
+            android:layout_marginTop="168dp"
+            android:text="Transport Information"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            android:textStyle="bold|italic"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/imageView2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtCarrierE"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="216dp"
+            android:text="CARRIER"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/ddlcarrierE"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <AutoCompleteTextView
+            android:id="@+id/ddlcarrierE"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/border_textview"
+            android:dropDownSelector="@color/blue"
+            android:imeOptions="actionNext"
+            android:inputType="text"
+            android:nextFocusDown="@+id/edtnumerotrailerE"
+            android:padding="12dp"
+            android:popupBackground="@color/orange"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.051"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtCarrierE" />
+
+        <TextView
+            android:id="@+id/txtvnumerocambionE"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:text="Trailor Box Unit Number"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edtnumerotrailerE"
+            app:layout_constraintTop_toBottomOf="@+id/ddlequipmentE" />
+
+        <EditText
+            android:id="@+id/edtnumerotrailerE"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/ddlequipmentE"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.051"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtvnumerocambionE" />
+
+        <TextView
+            android:id="@+id/txtvequipmentE"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:text="Type of Trasnport"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/ddlequipmentE"
+            app:layout_constraintTop_toBottomOf="@+id/ddlcarrierE" />
+
+        <Spinner
+            android:id="@+id/ddlequipmentE"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="4dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:entries="@array/ddlequipmentEn"
+            android:nextFocusDown="@+id/btncontinuardriverdatadescriptionenglish"
+            android:spinnerMode="dropdown"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.051"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtvequipmentE"></Spinner>
+
+        <Button
+            android:id="@+id/btnregresardriverdatadescriptionenglish"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="84dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="@color/blue"
+            android:text="Back"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btncontinuardriverdatadescriptionenglish" />
+
+        <Button
+            android:id="@+id/btncontinuardriverdatadescriptionenglish"
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="@color/blue"
+            android:text="Next"
+            android:textSize="24sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.355" />
+
+        <Switch
+            android:id="@+id/Keyboard2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/blue"
+            android:checked="true"
+            android:text="Keyboard"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="@+id/ddlequipmentE"
+            app:layout_constraintTop_toBottomOf="@+id/ddlequipmentE" />
+
+        <ImageView
+            android:id="@+id/btnimagedriverdatadescriptionHOMEEnglish"
+            android:layout_width="110dp"
+            android:layout_height="107dp"
+            android:layout_marginTop="56dp"
+            android:layout_marginEnd="44dp"
+            android:src="@drawable/home"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnregresardriverdatadescriptionenglish" />
+
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HOME"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/btnimagedriverdatadescriptionHOMEEnglish"
+            app:layout_constraintStart_toStartOf="@+id/btnimagedriverdatadescriptionHOMEEnglish"
+            app:layout_constraintTop_toBottomOf="@+id/btnimagedriverdatadescriptionHOMEEnglish" />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="521dp"
+            android:layout_height="185dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="16dp"
+            android:src="@drawable/rljoneslogo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

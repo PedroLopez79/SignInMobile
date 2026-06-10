@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/fragment_driverdataspanish"
+    android:background="@drawable/rljonesbackgroundmobile"
+    tools:context=".DriverDataSpanish">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="@string/hello_blank_fragment" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/imageView8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="60dp"
+            android:src="@drawable/information"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/txtBranchesText"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtBranchesText"
+            android:layout_width="519dp"
+            android:layout_height="43dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="144dp"
+            android:text="INFORMACION DEL CONDUCTOR"
+            android:textColor="#000000"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@+id/imageView2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtPrimerNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="204dp"
+            android:text="Nombre"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edtPrimerNombre"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/edtPrimerNombre"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/edtApellidos"
+            android:padding="12dp"
+            android:textAlignment="textStart"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.094"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtPrimerNombre" />
+
+        <EditText
+            android:id="@+id/edtApellidos"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/edtTelefono"
+            android:padding="12dp"
+            android:textAlignment="textStart"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.094"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtApellidos" />
+
+        <EditText
+            android:id="@+id/edtTelefono"
+            android:layout_width="900dp"
+            android:layout_height="70dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/border_textview"
+            android:inputType="text"
+            android:nextFocusDown="@+id/btncontinuardriverdataspanish"
+            android:padding="12dp"
+            android:textAlignment="textStart"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.079"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtTelefono" />
+
+        <TextView
+            android:id="@+id/txtApellidos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:text="Apellidos"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edtApellidos"
+            app:layout_constraintTop_toBottomOf="@+id/edtPrimerNombre" />
+
+        <TextView
+            android:id="@+id/txtTelefono"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="80dp"
+            android:text="Telefono"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/edtTelefono"
+            app:layout_constraintTop_toBottomOf="@+id/edtApellidos" />
+
+        <Button
+            android:id="@+id/btnregresardriverdataspanish"
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="96dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="@color/blue"
+            android:text="Regresar"
+            android:textSize="22sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btncontinuardriverdataspanish" />
+
+        <Button
+            android:id="@+id/btncontinuardriverdataspanish"
+            android:layout_width="250dp"
+            android:layout_height="100dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="@color/blue"
+            android:text="Continuar"
+            android:textSize="22sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.338" />
+
+        <Switch
+            android:id="@+id/Teclado1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/blue"
+            android:checked="true"
+            android:text="Teclado"
+            android:textColor="#000000"
+            android:textSize="22sp"
+            app:layout_constraintEnd_toEndOf="@+id/edtTelefono"
+            app:layout_constraintTop_toBottomOf="@+id/edtTelefono" />
+
+        <ImageView
+            android:id="@+id/btnimagedriverdataHOME"
+            android:layout_width="110dp"
+            android:layout_height="107dp"
+            android:layout_marginTop="52dp"
+            android:layout_marginEnd="40dp"
+            android:src="@drawable/home"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnregresardriverdataspanish" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="INICIO"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/btnimagedriverdataHOME"
+            app:layout_constraintStart_toStartOf="@+id/btnimagedriverdataHOME"
+            app:layout_constraintTop_toBottomOf="@+id/btnimagedriverdataHOME" />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="521dp"
+            android:layout_height="185dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="4dp"
+            android:src="@drawable/rljoneslogo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>
